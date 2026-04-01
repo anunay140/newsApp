@@ -4,11 +4,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Setup
 
-Add your NewsAPI key to `local.properties` (not committed to git):
-```
-NEWS_API_KEY=your_api_key_here
-```
-
 AWS Amplify (Cognito) is used for auth — the Amplify configuration must be present for sign-in/sign-up flows to work.
 
 ## Commands
@@ -62,7 +57,7 @@ Each screen has:
 
 ### Testing Conventions
 
-Tests use JUnit 4, MockK for mocking, Turbine for Flow assertions, and a `MainDispatcherRule` (in `test/util/`) that replaces `Dispatchers.Main` with `UnconfinedTestDispatcher`. All ViewModel tests follow the `given_condition_when_action_then_result` naming convention.
+Tests use JUnit 4, MockK for mocking, Turbine for Flow assertions, and a `MainDispatcherRule` (in `test/util/`) that replaces `Dispatchers.Main` with `UnconfinedTestDispatcher`. All ViewModel tests follow the backtick sentence naming convention: `` `given <condition>, when <action>, then <result>` ``.
 
 ### Dependency Injection
 
