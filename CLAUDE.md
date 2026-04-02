@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Ground Rules
+
+**Always verify against actual code — never trust documentation alone.** README files, comments, and other docs can be outdated or wrong. Before stating something as fact (e.g. a config value is required, a pattern is used, a convention exists), confirm it by reading the relevant source files, build configs, or tests directly.
+
 ## Setup
 
 AWS Amplify (Cognito) is used for auth — the Amplify configuration must be present for sign-in/sign-up flows to work.
